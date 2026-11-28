@@ -3,79 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102138">
+<meta name="theme-color" content="#edf5fc">
 <meta name="description" content="Air Care Doc brings mobile heating and air conditioning service to Glendale and Arizona’s West Valley. Explore AC repair, system diagnostics and seasonal maintenance.">
 <title>Air Care Doc | Mobile HVAC in Glendale &amp; the West Valley</title>
 <link rel="icon" type="image/png" href="air-care-doc-logo.png?v=4">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <script src="app.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <div class="utility"><div class="wrap utility-inner"><span><i class="pin" aria-hidden="true"></i> Glendale, AZ &amp; the West Valley</span><a href="#area">View service area <span class="arrow" aria-hidden="true"></span></a></div></div>
   <div class="wrap nav">
-    <a class="brand" href="#top"><img class="brand-icon" src="air-care-doc-logo.png?v=4" width="43" height="43" alt=""><span>Air Care <em>Doc</em><small>Mobile HVAC Service</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="air-care-doc-logo.png?v=4" width="46" height="46" alt=""><span>Air Care <em>Doc</em><small>Mobile HVAC Service</small></span></a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="Main navigation"><a href="#services">Services</a><a href="#process">How it works</a><a href="#area">Service area</a><a href="#faq">FAQs</a></nav>
     <a class="button nav-cta" href="#request">Request service <span class="arrow" aria-hidden="true"></span></a>
   </div>
 </header>
 <main id="main">
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> Mobile heating &amp; cooling</p>
-        <h1>Desert heat.<br><em>Expert care.</em></h1>
-        <p class="lede">AC repair, heating diagnostics, and seasonal tune-ups at your door in Glendale and across the West Valley.</p>
-        <div class="hero-actions"><a class="button" href="#request">Request service <span class="arrow" aria-hidden="true"></span></a><a class="button outline" href="#services">Explore services <span aria-hidden="true">↓</span></a></div>
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Glendale, AZ &amp; the West Valley</p>
+      <h1 id="hero-title">Heating &amp; cooling<br><em>at your doorstep.</em></h1>
+      <p class="lede">Air Care Doc brings AC repair, heating diagnostics, and seasonal tune-ups to your home.</p>
+      <a class="button" href="#request">Request service <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+    <div class="hero-feature">
+      <img class="hero-photo" src="hvac-hero.webp" width="1536" height="1024" alt="HVAC technician checking an outdoor air conditioning unit" fetchpriority="high">
+      <nav class="service-shortcuts" aria-label="Request service by type">
+        <h2>How can we help?</h2>
+        <a href="#request" data-service="AC diagnosis and repair"><span aria-hidden="true">❄</span> AC diagnosis &amp; repair <i class="arrow" aria-hidden="true"></i></a>
+        <a href="#request" data-service="Heating and heat pumps"><span aria-hidden="true">☼</span> Heating &amp; heat pumps <i class="arrow" aria-hidden="true"></i></a>
+        <a href="#request" data-service="Seasonal tune-up"><span aria-hidden="true">✓</span> Seasonal tune-ups <i class="arrow" aria-hidden="true"></i></a>
+      </nav>
+    </div>
+  </section>
+  <div class="wrap section service-and-process">
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">HVAC services</h2>
+      <div class="service-grid">
+        <article class="service"><span class="service-icon" aria-hidden="true">❄</span><div><h3>AC diagnosis &amp; repair</h3><p>Warm air, weak airflow, short cycling, or a unit that won’t start.</p><ul><li>Thermostat and electrical checks</li><li>Airflow and coil inspection</li><li>Condensate drain and system diagnostics</li></ul><a class="service-link" href="#request" data-service="AC diagnosis and repair">Request AC service <span class="arrow" aria-hidden="true"></span></a></div></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">☼</span><div><h3>Heating &amp; heat pumps</h3><p>Cold rooms, uneven temperatures, unusual noises, or a system that won’t switch modes.</p><ul><li>Heat pump performance checks</li><li>Thermostat and operating controls</li><li>Heating startup and airflow inspection</li></ul><a class="service-link" href="#request" data-service="Heating and heat pumps">Request heating service <span class="arrow" aria-hidden="true"></span></a></div></article>
+        <article class="service"><span class="service-icon" aria-hidden="true">✓</span><div><h3>Seasonal tune-ups</h3><p>Check how your system is running before the toughest months of the year.</p><ul><li>Filter, coil, and drain inspection</li><li>Electrical and operating checks</li><li>Cooling or heating performance review</li></ul><a class="service-link" href="#request" data-service="Seasonal tune-up">Request a tune-up <span class="arrow" aria-hidden="true"></span></a></div></article>
       </div>
-      
-    </div>
-  </section>
-  <div class="benefits">
-    <div class="wrap benefit-grid">
-      <div><span class="benefit-icon" aria-hidden="true">⌖</span><p><strong>Service at your door</strong><small>Mobile visits in the West Valley</small></p></div>
-      <div><span class="benefit-icon" aria-hidden="true">◉</span><p><strong>Find the cause</strong><small>On-site heating and cooling diagnostics</small></p></div>
-      <div><span class="benefit-icon" aria-hidden="true">✓</span><p><strong>Know your options</strong><small>Review the work before you decide</small></p></div>
-    </div>
-  </div>
-  <section class="wrap section" id="services">
-    <div class="section-head"><div><p class="eyebrow"><span></span> HVAC services</p><h2>What can we help with?</h2></div><p>From an AC that blows warm air to a heat pump that keeps cycling, start with what you’re noticing at home.</p></div>
-    <div class="service-grid">
-      <article class="service"><span class="service-icon" aria-hidden="true">❄</span><h3>AC diagnosis &amp; repair</h3><p>Warm air, weak airflow, short cycling, or a unit that won’t start.</p><ul><li>Thermostat and electrical checks</li><li>Airflow and coil inspection</li><li>Condensate drain and system diagnostics</li></ul><a class="service-link" href="#request" data-service="AC diagnosis and repair">Request AC service <span class="arrow" aria-hidden="true"></span></a></article>
-      <article class="service"><span class="service-icon" aria-hidden="true">☼</span><h3>Heating &amp; heat pumps</h3><p>Cold rooms, uneven temperatures, unusual noises, or a system that won’t switch modes.</p><ul><li>Heat pump performance checks</li><li>Thermostat and operating controls</li><li>Heating startup and airflow inspection</li></ul><a class="service-link" href="#request" data-service="Heating and heat pumps">Request heating service <span class="arrow" aria-hidden="true"></span></a></article>
-      <article class="service"><span class="service-icon" aria-hidden="true">◫</span><h3>Seasonal tune-ups</h3><p>Check how your system is running before the toughest months of the year.</p><ul><li>Filter, coil, and drain inspection</li><li>Electrical and operating checks</li><li>Cooling or heating performance review</li></ul><a class="service-link" href="#request" data-service="Seasonal tune-up">Request a tune-up <span class="arrow" aria-hidden="true"></span></a></article>
-    </div>
-  </section>
-  <section class="process section" id="process">
-    <div class="wrap process-grid">
-      <div><p class="eyebrow"><span></span> What to expect</p><h2>From the first call<br>to the next step.</h2><p class="muted">A mobile service visit starts with your symptoms and ends with a clear explanation of what we found.</p></div>
+    </section>
+    <aside class="process" id="process" aria-labelledby="process-title">
+      <h2 id="process-title">How a visit works</h2>
       <ol class="steps">
         <li><span>1</span><div><h3>Tell us what’s happening</h3><p>Share your ZIP code, what the system is doing, and when the issue started.</p></div></li>
         <li><span>2</span><div><h3>We check the system on site</h3><p>We look at the equipment and test the components most likely to explain the symptoms.</p></div></li>
         <li><span>3</span><div><h3>Review the findings and options</h3><p>We talk through the findings, the proposed work, and the cost before you decide how to proceed.</p></div></li>
       </ol>
-    </div>
-  </section>
-  <section class="wrap section coverage" id="area">
-    <div><p class="eyebrow"><span></span> Service area</p><h2>Based in Glendale.<br>On the road in the West Valley.</h2><p class="muted">Send us your ZIP code so we can confirm coverage and availability for your address.</p><a class="service-link" href="#request">Ask about your neighborhood <span class="arrow" aria-hidden="true"></span></a></div>
-    <div class="area-panel"><i class="pin" aria-hidden="true"></i><p>Glendale, Arizona</p><span>Serving the surrounding West Valley</span></div>
-  </section>
-  <section class="faq section" id="faq">
-    <div class="wrap faq-grid">
-      <div><p class="eyebrow"><span></span> Before your visit</p><h2>Common questions</h2></div>
-      <div>
-        <details><summary>What should I include in my service request?</summary><p>Your ZIP code, when the issue started, and what you notice are the most useful details. Include the equipment type or thermostat error code if you already have it.</p></details>
-        <details><summary>Do I need to know what’s wrong with my system?</summary><p>A description is enough to get started. Mention symptoms such as warm air, unusual sounds, uneven temperatures, or a system that keeps shutting off.</p></details>
-        <details><summary>Can you help me weigh repair versus replacement?</summary><p>Select “Repair or replacement guidance” in your request. The system’s condition, repair history, and the cost of the proposed work can help you decide.</p></details>
-        <details><summary>How do I know whether you cover my address?</summary><p>Air Care Doc is based in Glendale and serves the surrounding West Valley. Include your ZIP code so coverage can be confirmed for your visit.</p></details>
-      </div>
-    </div>
+    </aside>
+  </div>
+  <section class="wrap coverage" id="area" aria-labelledby="area-title">
+    <div class="coverage-heading"><i class="pin" aria-hidden="true"></i><div><p class="eyebrow">Service area</p><h2 id="area-title">Glendale &amp; the West Valley</h2></div></div>
+    <p>Include your ZIP code so we can confirm coverage and availability for your address.</p>
+    <a class="service-link" href="#request">Check coverage <span class="arrow" aria-hidden="true"></span></a>
   </section>
   <section class="request section" id="request">
-    <div class="wrap request-grid">
-      <div><p class="eyebrow"><span></span> Request service</p><h2>Let’s get your home comfortable.</h2><p>Tell us what’s going on with your system and where you’re located.</p><p class="request-location"><i class="pin" aria-hidden="true"></i> Glendale, AZ &amp; the West Valley</p></div>
+    <div class="wrap request-inner">
+      <div class="request-heading"><h2>Request service</h2><p>Tell us what’s going on with your system and where you’re located.</p></div>
       <form id="request-form" action="/api/service-request" method="post">
         <div hidden aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <div class="fields">
@@ -91,7 +79,18 @@
       </form>
     </div>
   </section>
+  <section class="faq section" id="faq">
+    <div class="wrap faq-grid">
+      <h2>Common questions</h2>
+      <div>
+        <details><summary>What should I include in my service request?</summary><p>Your ZIP code, when the issue started, and what you notice are the most useful details. Include the equipment type or thermostat error code if you already have it.</p></details>
+        <details><summary>Do I need to know what’s wrong with my system?</summary><p>A description is enough to get started. Mention symptoms such as warm air, unusual sounds, uneven temperatures, or a system that keeps shutting off.</p></details>
+        <details><summary>Can you help me weigh repair versus replacement?</summary><p>Select “Repair or replacement guidance” in your request. The system’s condition, repair history, and the cost of the proposed work can help you decide.</p></details>
+        <details><summary>How do I know whether you cover my address?</summary><p>Air Care Doc is based in Glendale and serves the surrounding West Valley. Include your ZIP code so coverage can be confirmed for your visit.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap footer-inner"><a class="brand" href="#top"><img class="brand-icon" src="air-care-doc-logo.png?v=4" width="43" height="43" alt=""><span>Air Care <em>Doc</em><small>Mobile HVAC Service</small></span></a><a href="https://autocaredoc.com/">From the owner of Auto Care Doc</a><p>© <span id="year">2026</span> Air Care Doc | Created by <a href="https://way2fire.com/">Way2Fire</a></p></div></footer>
+<footer><div class="wrap footer-inner"><a class="brand" href="#top"><img class="brand-icon" src="air-care-doc-logo.png?v=4" width="46" height="46" alt=""><span>Air Care <em>Doc</em><small>Mobile HVAC Service</small></span></a><a href="https://autocaredoc.com/">From the owner of Auto Care Doc</a><p>© <span id="year">2026</span> Air Care Doc | Created by <a href="https://way2fire.com/">Way2Fire</a></p></div></footer>
 </body>
 </html>
