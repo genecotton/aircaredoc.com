@@ -75,8 +75,8 @@
   <section class="request section" id="request">
     <div class="wrap request-grid">
       <div><p class="eyebrow"><span></span> Request service</p><h2>Let’s get your home comfortable.</h2><p>Tell us what’s going on with your system and where you’re located.</p><p class="request-location"><i class="pin" aria-hidden="true"></i> Glendale, AZ &amp; the West Valley</p></div>
-      <form id="request-form">
-        <p class="preview-note">Design preview. This form prepares a summary without sending it.</p>
+      <form id="request-form" action="/api/service-request" method="post">
+        <div hidden aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <div class="fields">
           <label>Name<input name="name" autocomplete="name" required maxlength="90"></label>
           <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
@@ -85,8 +85,8 @@
         </div>
         <label>Service<select name="service" id="service-choice" required><option value="">Choose a service</option><option>AC diagnosis and repair</option><option>Heating and heat pumps</option><option>Seasonal tune-up</option><option>Repair or replacement guidance</option><option>Not sure yet</option></select></label>
         <label>What’s happening?<textarea name="details" rows="3" required maxlength="1500"></textarea></label>
-        <button class="button" type="submit">Preview request <span class="arrow" aria-hidden="true"></span></button>
-        <div class="form-result" id="request-result" tabindex="-1" hidden><strong>Service request preview</strong><p id="request-summary"></p></div>
+        <button class="button" type="submit">Send service request <span class="arrow" aria-hidden="true"></span></button>
+        <p class="form-result" id="request-result" role="status" tabindex="-1" hidden></p>
       </form>
     </div>
   </section>

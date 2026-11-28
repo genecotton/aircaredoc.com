@@ -3,7 +3,7 @@ const navigation = document.querySelector("#navigation");
 const serviceChoice = document.querySelector("#service-choice");
 const form = document.querySelector("#request-form");
 const result = document.querySelector("#request-result");
-const summary = document.querySelector("#request-summary");
+const submitButton = form.querySelector("button");
 
 function setMenuOpen(isOpen) {
   menu.setAttribute("aria-expanded", String(isOpen));
@@ -36,17 +36,30 @@ form.addEventListener("input", () => {
   result.hidden = true;
 });
 
-form.addEventListener("submit", (event) => {
+form.addEventListener("submit", async (event) => {
   event.preventDefault();
-  const fields = new FormData(form);
-  summary.textContent = [
-    fields.get("name"),
-    [fields.get("email"), fields.get("phone")].filter(Boolean).join(" · "),
-    fields.get("service") + " · ZIP " + fields.get("zip"),
-    fields.get("details"),
-  ].join("\n");
+  if (submitButton.disabled) return;
+
+  const fields = new URLSearchParams(new FormData(form));
+  submitButton.disabled = true;
   result.hidden = false;
-  result.focus();
+  result.textContent = "Sending your request…";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: fields,
+    });
+    const data = await response.json();
+    result.textContent = data.message;
+    if (response.ok) form.reset();
+  } catch {
+    result.textContent = "We couldn’t confirm that your request was sent. Please try again later.";
+  } finally {
+    submitButton.disabled = false;
+    result.hidden = false;
+    result.focus();
+  }
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
